@@ -3,12 +3,12 @@
 ```prolog
 % requirements.pl
 
-requirement(course).
+requirement(edsml).
 requirement(github_account).
 format(ada, ID) :- atom(ID).
 
 environment_ready :-
-    requirement(course),
+    requirement(edsml),
     requirement(github_account),
     format(ada, 'c51fc7d4eb').
 ```
@@ -24,4 +24,8 @@ true.
 true.
 ```
 
-The logic holds. Proved a presence.
+---
+
+**The logic holds. Proved a presence.**  
+<!-- Hover for identity -->
+<sub><a href="https://github.com/alyenup" title="It’s me, alyenup."><code>whoami</code></a></sub>
