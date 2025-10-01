@@ -1,16 +1,27 @@
-## Hi there 👋
+## ID: `c51fc7d4eb`
 
-<!--
-**ada-c51fc7d4eb/ada-c51fc7d4eb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```prolog
+% requirements.pl
 
-Here are some ideas to get you started:
+requirement(course).
+requirement(github_account).
+format(ada, ID) :- atom(ID).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+environment_ready :-
+    requirement(course),
+    requirement(github_account),
+    format(ada, 'c51fc7d4eb').
+```
+
+```bash
+$ swipl
+```
+```prolog
+?- [requirements].
+true.
+
+?- environment_ready.
+true.
+```
+
+The logic holds. Proved a presence.
